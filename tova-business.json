@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-09T00:04:30.678Z",
+  "slug": "parafedcanterbury",
+  "name": "ParaFed Canterbury",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+6433854449",
+    "email": "info@parafedcanterbury.co.nz",
+    "address": "108 Sawyers Arms Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/126745727396089",
+    "instagram": "https://www.instagram.com/parafedcanterbury1"
+  },
+  "about": {
+    "overview": "ParaFed Canterbury is one of the leading regional Para sports providers in New Zealand",
+    "tagline": "ParaFed Canterbury",
+    "services": [
+      "LOCATION",
+      "POSTAL",
+      "MOBILITY PARKING PERMITS",
+      "TOTAL MOBILITY TAXI CARDS",
+      "ACCESSIBLE HOLIDAY UNITS",
+      "VEHICLE ADAPTIONS LTD"
+    ]
+  },
+  "before": {
+    "url": "https://www.parafedcanterbury.co.nz/",
+    "domain": "parafedcanterbury.co.nz",
+    "score": 0,
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/parafed-canterbury/",
+    "repoUrl": "https://github.com/tova-studio/parafed-canterbury",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-09T00:04:30.678Z"
+  }
+}
